@@ -1,0 +1,37 @@
+{
+  "name": "open-release-packet",
+  "version": "0.1.0",
+  "description": "Artist-owned portable music release packet standard.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "orp-validate": "./bin/validate.js"
+  },
+  "exports": {
+    "./schema/v0.1": "./schema/v0.1.schema.json",
+    "./example/v0.1": "./examples/minimal-open-release-packet.json"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "schema",
+    "examples",
+    "bin",
+    "docs"
+  ],
+  "scripts": {
+    "validate:example": "node ./bin/validate.js ./examples/minimal-open-release-packet.json"
+  },
+  "keywords": [
+    "music",
+    "release",
+    "distribution",
+    "metadata",
+    "ddex",
+    "nft",
+    "collectibles",
+    "artist-owned",
+    "open-standard"
+  ]
+}
